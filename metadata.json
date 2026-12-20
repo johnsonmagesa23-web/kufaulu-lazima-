@@ -1,0 +1,6 @@
+{
+  "name": "KUFAULU NI LAZIMA",
+  "description": "Interactive O-Level secondary school learning platform for Tanzania (Form One to Form Four). Learn Today, Succeed Tomorrow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "/",
+  "name": "KUFAULU NI LAZIMA",
+  "short_name": "Kufaulu",
+  "description": "Learn Today, Succeed Tomorrow. Interactive O-Level secondary school learning platform for Tanzania (Form One to Form Four).",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#1D4ED8",
+  "background_color": "#F8FAFC",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/src/assets/images/app_logo_icon_1797709998494.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "maskable"
+    }
+  ]
+}
